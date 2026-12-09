@@ -6,6 +6,14 @@ O projeto é uma pequena plataforma escolar, deliberadamente simples, criada par
 
 > **Regra de segurança:** execute apenas em `127.0.0.1`/localhost, com dados fictícios. Não publique uma versão deliberadamente vulnerável na Internet ou na rede escolar.
 
+## 📦 Entrega
+
+**Aluno:** Aldir Clayton F. Pedro
+
+Projeto completo em .zip, com o laboratório de Injeção SQL: **[entrega/SecureSchool_Lab_Aldir_Pedro.zip](entrega/SecureSchool_Lab_Aldir_Pedro.zip)**
+
+Para correr depois de extrair: `pip install -r requirements.txt`, depois `python init_db.py` e `python app.py`.
+
 ## Funcionalidades incluídas
 
 - login/logout e sessões com expiração;
